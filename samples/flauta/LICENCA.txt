@@ -1,0 +1,9 @@
+Flauta transversal — gravações tonejs-instruments (Nicholaus Brosowsky),
+https://github.com/nbrosowsky/tonejs-instruments
+Gravações originais VSCO 2 Community Edition (Versilian Studios).
+Licença CC-BY 3.0: https://creativecommons.org/licenses/by/3.0/
+Baixado da fonte original (samples/flute), convertido para mono
+MP3 64 kbps, cortado em 8 s com fade-out. As demais alturas são
+obtidas da gravação mais perto (no máximo 2 semitons), com
+sustentação em loop com crossfade. A flauta doce usa o sintetizador
+do esboço de W (não há gravação livre de flauta doce nessa fonte).

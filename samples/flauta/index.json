@@ -1,0 +1,17 @@
+{
+ "instrumento": "flauta transversal",
+ "fonte": "tonejs-instruments (Nicholaus Brosowsky) — gravações VSCO 2 Community Edition (Versilian Studios)",
+ "licenca": "CC-BY 3.0",
+ "notas": [
+  { "file": "C4.mp3", "name": "C4", "midi": 60 },
+  { "file": "E4.mp3", "name": "E4", "midi": 64 },
+  { "file": "A4.mp3", "name": "A4", "midi": 69 },
+  { "file": "C5.mp3", "name": "C5", "midi": 72 },
+  { "file": "E5.mp3", "name": "E5", "midi": 76 },
+  { "file": "A5.mp3", "name": "A5", "midi": 81 },
+  { "file": "C6.mp3", "name": "C6", "midi": 84 },
+  { "file": "E6.mp3", "name": "E6", "midi": 88 },
+  { "file": "A6.mp3", "name": "A6", "midi": 93 },
+  { "file": "C7.mp3", "name": "C7", "midi": 96 }
+ ]
+}
